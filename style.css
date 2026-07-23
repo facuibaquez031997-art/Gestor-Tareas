@@ -1,0 +1,101 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(165, 97, 225);
+}
+
+main {
+    border: none;
+    text-align: center;
+    background-color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-left: 30%;
+    margin-right: 30%;
+    padding: 10px;
+}
+
+.input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.question{
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: solid 1px rgb(240, 228, 228);
+}
+
+.tarea{
+    width: 50%;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(45, 66, 255);
+    color: white;
+    cursor: pointer;
+}
+
+.tarea:hover{
+    background-color: rgb(22, 42, 226);
+}
+
+button {
+    display: block; /* Obliga al botón a comportarse como una caja entera */
+    margin: 0 auto; /* Lo centra */
+}
+
+.container-hijo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: solid 1px rgb(236, 232, 232);
+    border-radius: 5px;
+    gap: 5px;
+    flex-direction: row;
+    background-color: rgba(235, 235, 231, 0.578);
+    padding: 5px;
+}
+
+.btn {
+    margin-right: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer{
+    color: rgb(146, 149, 152);
+    padding: 10px;
+}
+
+.btn-limpiar{
+    border: none;
+    background-color: transparent;
+    color: rgb(255, 0, 0);
+}
+
+.btn-limpiar:hover{
+    transform: translateY(-2px);
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📚Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1><strong>Mis Tareas Pendientes</strong></h1>
+        <br><br>
+        <section class="input">
+            <input class="question" type="text" placeholder="¿Qué necesitas hacer hoy?">
+            <button class="tarea">Agregar Tarea</button>
+        </section>
+        <br><br>
+        <section class="container">
+            <div class="container-hijo">
+                <input id="check1" type="checkbox"> 
+                <p>Estudiar etiquetas semánticas</p> 
+                <button class="btn" type="button">❌</button>
+            </div>
+            <br><br>
+            <div class="container-hijo">
+                <input id="check2" type="checkbox"> 
+                <p>Tomar dos litros de agua</p> 
+                <button class="btn" type="button">❌</button>
+            </div>
+            <br><br>
+            <div class="container-hijo">
+                <input id="check3" type="checkbox"> 
+                <p>Avanzar en el Proyecto GitHub</p> 
+                <button class="btn" type="button">❌</button>
+            </div>
+        </section>
+        <br><br>
+        <hr>
+        <footer>
+            <p class="footer">Tenes 2 tareas pendientes</p>
+            <button class="btn-limpiar">Limpiar completadas</button>
+        </footer>
+    </main>
+</body>
+</html>
